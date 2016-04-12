@@ -13,7 +13,7 @@ TurbineDAQ is designed to be portable, i.e., it does not need to be installed. S
     git clone https://github.com/petebachant/TurbineDAQ-project-template my-new-experiment
     ```
 
-2. Rename the template as the upstream remote
+2. Rename the template as the upstream remote:
 
     ```bash
     cd my-new-experiment

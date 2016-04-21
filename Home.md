@@ -39,5 +39,7 @@ _TurbineDAQ_ is designed to be portable, i.e., it does not need to be installed.
     git push origin master -u
     ```
 
+    For this example, a new repo named `my-new-experiment` would have already been created on GitHub by the user `myusername`.
+
 2. Edit `Config/turbine_properties.json` with a text editor to reflect the turbines to be used in the experiment.
 3. Create/edit CSVs of test matrix sections in `Config/Test plan`. This can be done with a text editor or spreadsheet application (be sure to export to CSV, not e.g. *.xlsx). Note that currently run numbers should start from zero, until [issue #56](https://github.com/petebachant/TurbineDAQ/issues/56) is fixed. See the [RM2 tow tank experiment repo](https://github.com/UNH-CORE/RM2-tow-tank) for examples, which include matrix sections for tare drag, tare torque, and settling runs.

@@ -23,12 +23,14 @@ _TurbineDAQ_ is designed to be portable, i.e., it does not need to be installed.
     git clone https://github.com/petebachant/TurbineDAQ-project-template my-new-experiment
     ```
 
-2. Rename the template as the upstream remote:
+2. Rename the `origin` remote to `template`:
 
     ```bash
     cd my-new-experiment
-    git remote rename origin upstream
+    git remote rename origin template
     ```
+
+    Note: This allows any updates to the template to be incorporated with `git pull template master`.
 
 3. Create a new repository and add this as the origin remote (optional, but highly recommended):
 

@@ -7,7 +7,7 @@ So far, _TurbineDAQ_ has been used at UNH with the [Python(x,y) distribution](ht
 
     pip install daqmx acspy nortek micronopt
 
-The ACS Motion Control _SPiiPlus MMI Application Studio_, National Instruments DAQmx drivers, and the Nortek PdCommATL library will also need to be installed separately.
+The ACS Motion Control _SPiiPlus MMI Application Studio_, National Instruments DAQmx drivers, and the Nortek _PdCommATL_ library will also need to be installed separately.
 
 
 ## Running 

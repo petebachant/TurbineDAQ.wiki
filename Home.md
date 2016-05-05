@@ -5,7 +5,7 @@ Welcome to the TurbineDAQ wiki!
 
 So far, TurbineDAQ has been used at UNH with the [Python(x,y) distribution](http://python-xy.github.io/), though it should work elsewhere as well. Additional Python dependencies (beyond Python(x,y)) can be installed with
 
-    pip install daqmx acspy nortek micronopt
+    pip install pydaqmx daqmx acspy nortek micronopt
 
 The ACS Motion Control SPiiPlus MMI Application Studio, National Instruments DAQmx drivers, and the Nortek PdCommATL library will also need to be installed separately.
 
